@@ -19,7 +19,7 @@ const HomeLayouts = () => {
         <Navbar />
       </nav>
       {/*  */}
-      <main className="my-3 w-11/12 mx-auto  grid grid-cols-12">
+      <main className="my-3 w-11/12 mx-auto  grid grid-cols-12 gap-3">
         <aside className="col-span-3">
           <LeftAside />
         </aside>
