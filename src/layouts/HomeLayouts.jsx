@@ -20,13 +20,13 @@ const HomeLayouts = () => {
       </nav>
       {/*  */}
       <main className="my-3 w-11/12 mx-auto  grid grid-cols-12 gap-3">
-        <aside className="col-span-3">
+        <aside className="col-span-3 sticky top-2 h-fit">
           <LeftAside />
         </aside>
         <section className="main col-span-6">
           <Outlet />
         </section>
-        <aside className="col-span-3">
+        <aside className="col-span-3 sticky top-2 h-fit">
           <RightAside />
         </aside>
       </main>
